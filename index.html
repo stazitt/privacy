@@ -38,7 +38,7 @@
 
   <h2>Who it is shared with</h2>
   <p>The app sends a video, its caption and its thumbnail only to the platforms the owner chooses to post to. These may include Facebook, Instagram, Threads, YouTube, TikTok and X. Each platform handles that content under its own privacy policy.</p>
-  <p>Some platforms need to download a file from a web link. In that case, the app creates a temporary link through Cloudflare, which carries the file to the platform. The link stops working when the posting job ends.</p>
+  <p>Some platforms need to download a file from a web link. In that case, the app uploads the file to the owner's private GitHub storage and gives the platform a temporary link to it. The app deletes the file from GitHub when the posting job ends. If GitHub is not connected, the app may use a temporary Cloudflare link instead, which stops working when the posting job ends.</p>
 
   <h2>YouTube</h2>
   <p>The app uses YouTube API Services to upload videos. Use of YouTube is covered by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Access can be removed at any time from the <a href="https://myaccount.google.com/connections">Google account connections page</a>.</p>
